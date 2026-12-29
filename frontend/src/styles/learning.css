@@ -468,6 +468,8 @@
   background: #f4f8f5;
   border-radius: 9px;
   font-size: 13px;
+  line-height: 1.65;
+  white-space: pre-line;
   color: #5a7664;
 }
 .history-list {

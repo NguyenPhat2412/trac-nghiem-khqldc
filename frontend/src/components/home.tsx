@@ -309,20 +309,21 @@ export function Home() {
                     </span>
                   </div>
                   <button
-                    className="button outline wide"
-                    disabled={busy}
-                    onClick={() => start({ quizId: q.id })}
-                  >
-                    Làm bài <ArrowRight size={18} />
-                  </button>
-                  <button
-                    className="button ghost wide"
+                    className="button wide"
                     disabled={busy}
                     onClick={() =>
                       start({ quizId: q.id, instantFeedback: true })
                     }
                   >
                     Học từng câu · Hiện đáp án ngay
+                  </button>
+                  <button
+                    className="button outline wide"
+                    disabled={busy}
+                    title="Chế độ xếp hạng · Xem toàn bộ đáp án và lời giải sau khi nộp bài"
+                    onClick={() => start({ quizId: q.id })}
+                  >
+                    Làm bài <ArrowRight size={18} />
                   </button>
                 </article>
               ))}
