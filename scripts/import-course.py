@@ -6,6 +6,7 @@ import json
 import os
 import http.cookiejar
 import urllib.request
+import re
 import runpy
 from pathlib import Path
 
@@ -121,6 +122,45 @@ if not (current_ch5 and current_ch5['description'] == ch5_desc and ch5_snapshot_
         'description': ch5_desc,
         'status': 'PUBLISHED', 'questionIds': ch5_ids, 'timeLimitSeconds': 1000,
         'questionSeconds': 30, 'shuffle': True}, 'PUT' if prev_ch5 else 'POST')
+
+hard_quiz_title = 'Bộ đề Khó · Tổng hợp 8 chương · 100 câu'
+sit_rx = re.compile(
+    r'(tình huống|giả sử|một công ty|một doanh nghiệp|một trưởng phòng|một nhà quản lý|'
+    r'một nhóm|một đơn vị|khi một|nếu một|trường hợp|trong bối cảnh|một bệnh viện|'
+    r'một trường|một nhà máy|một dự án|một cửa hàng|một ngân hàng|một tổ chức|'
+    r'một phòng ban|một giám đốc|một quản lý|một nhân viên|một cơ quan|một lãnh đạo|'
+    r'một xưởng|một đội|một trung tâm|một chi nhánh|một bộ phận|một tập đoàn|'
+    r'một trưởng nhóm|một tổng giám đốc|một phó giám đốc|ban giám đốc|doanh nghiệp [A-Z]|'
+    r'công ty [A-Z]|phòng [a-zà-ỹ]+ (gặp|đang|bị|phát hiện|muốn|cần|triển khai|đề xuất)|'
+    r'khi triển khai|khi xảy ra|khi phát hiện|trước biến động|trước áp lực|sau khi sáp nhập|'
+    r'sau khi mở rộng|đứng trước)', re.I)
+abs_rx = re.compile(
+    r'\b(chỉ|hoàn toàn|tuyệt đối|không bao giờ|không cần|bỏ qua|duy nhất|luôn luôn|'
+    r'mọi lúc|không có bất kỳ|chỉ cần|loại bỏ|không liên quan|tự ý|độc đoán|'
+    r'máy móc|cứng nhắc|không thay đổi|mọi trường hợp|bắt buộc phải|không hề)\b', re.I)
+hard_quotas = {1: 13, 2: 12, 3: 13, 4: 12, 5: 13, 6: 12, 7: 12, 8: 13}
+pub_by_key = {(q['chapterId'], q['text']): q['id'] for q in all_questions if q['status'] == 'PUBLISHED'}
+hard_ids = []
+for n in range(1, 9):
+    pool = [q for q in source['questions']
+            if q['chapter'] == n and q['difficulty'] == 'HARD' and sit_rx.search(q['text'])]
+    pool.sort(key=lambda q: (
+        int(any(abs_rx.search(o) for o in q['options'])),
+        max(len(o.strip()) for o in q['options']) - min(len(o.strip()) for o in q['options']),
+        -len(q['text'])))
+    hard_ids.extend(pub_by_key[chapter_ids[n], q['text']] for q in pool[:hard_quotas[n]])
+assert len(hard_ids) == 100, 'Bộ đề Khó cần đủ 100 câu đã xuất bản'
+hard_desc = '100 câu mức Khó chọn lọc đều 8 chương (100% tình huống vận dụng & phân tích chuyên sâu, không đoán mẹo) · Nguồn: Giáo trình Khoa học quản lý đại cương (2019).'
+current_hard = next((q for q in quizzes if q['title'] == hard_quiz_title and q['status'] == 'PUBLISHED'), None)
+hard_snapshot_ok = current_hard and {q['id'] for q in current_hard['questions']} == set(hard_ids) and all(
+    q['id'] in questions_by_id and all(q[field] == questions_by_id[q['id']][field] for field in snapshot_fields)
+    for q in current_hard['questions'])
+if not (current_hard and current_hard['description'] == hard_desc and hard_snapshot_ok):
+    prev_hard = max((q for q in quizzes if q['title'] == hard_quiz_title), key=lambda q: q['version'], default=None)
+    call('/admin/quizzes' + ('/' + prev_hard['id'] if prev_hard else ''), {'title': hard_quiz_title,
+        'description': hard_desc,
+        'status': 'PUBLISHED', 'questionIds': hard_ids, 'timeLimitSeconds': 4000,
+        'questionSeconds': 35, 'shuffle': True}, 'PUT' if prev_hard else 'POST')
 
 # Archive superseded basic/expanded questions only after replacement quizzes were published.
 archive = json.loads((root / 'content/archived-basic-questions.json').read_text())
