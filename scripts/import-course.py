@@ -49,15 +49,21 @@ for n, title in enumerate(source['chapters'], 1):
         chapter = call('/admin/chapters/' + existing['id'], existing | {'description': description}, 'PUT')
     chapter_ids[n] = chapter['id']
 existing_questions = call('/admin/questions')
-known = {(q['chapterId'], q['text']) for q in existing_questions}
+known = {(q['chapterId'], q['text']): q for q in existing_questions}
 pending = []
+updated_now = 0
 for q in source['questions']:
     chapter_id = chapter_ids[q['chapter']]
-    if (chapter_id, q['text']) not in known:
-        pending.append({k: q[k] for k in ('text', 'options', 'correct', 'explanation', 'difficulty')} |
-                       {'chapterId': chapter_id, 'status': 'PUBLISHED', 'imageUrl': ''})
-if pending:
-    call('/admin/import/commit', pending)
+    payload = {k: q[k] for k in ('text', 'options', 'correct', 'explanation', 'difficulty')} | {
+        'chapterId': chapter_id, 'status': 'PUBLISHED', 'imageUrl': ''}
+    prev = known.get((chapter_id, q['text']))
+    if prev is None:
+        pending.append(payload)
+    elif any(prev[k] != payload[k] for k in ('options', 'correct', 'explanation', 'difficulty', 'status')):
+        call('/admin/questions/' + prev['id'], prev | payload, 'PUT')
+        updated_now += 1
+for i in range(0, len(pending), 200):
+    call('/admin/import/commit', pending[i:i + 200])
 all_questions = call('/admin/questions')
 questions_by_id = {q['id']: q for q in all_questions}
 quizzes = call('/admin/quizzes')
@@ -82,21 +88,28 @@ for n, title in enumerate(source['chapters'], 1):
         'questionSeconds': 30, 'shuffle': True}, 'PUT' if previous else 'POST')
 
 group_title = 'Nhóm 7 · Lập kế hoạch · 50 câu'
-if not any(q['title'] == group_title and q['status'] == 'PUBLISHED' for q in quizzes):
-    group_texts = {q['text'] for q in source['questions'] if q['source'] == 'csv-nhom7'}
-    group_ids = [q['id'] for q in all_questions if q['chapterId'] == chapter_ids[3] and q['text'] in group_texts and q['status'] == 'PUBLISHED']
-    assert len(group_ids) == 50, 'Bộ Nhóm 7 cần đủ 50 câu trước khi xuất bản'
-    call('/admin/quizzes', {'title': group_title,
-        'description': 'Nguồn: Nhom 7 - Quizz.csv · Giữ đáp án từ tệp được cung cấp',
+group_texts = {q['text'] for q in source['questions'] if q['source'] == 'csv-nhom7'}
+group_ids = [q['id'] for q in all_questions if q['chapterId'] == chapter_ids[3] and q['text'] in group_texts and q['status'] == 'PUBLISHED']
+assert len(group_ids) == 50, 'Bộ Nhóm 7 cần đủ 50 câu trước khi xuất bản'
+group_desc = 'Nguồn: Nhom 7 - Quizz.csv · Đã nâng độ khó & cân bằng phương án nhiễu'
+current_group = next((q for q in quizzes if q['title'] == group_title and q['status'] == 'PUBLISHED'), None)
+snapshot_fields = ('text', 'options', 'correct', 'explanation', 'difficulty', 'imageUrl')
+group_snapshot_ok = current_group and {q['id'] for q in current_group['questions']} == set(group_ids) and all(
+    q['id'] in questions_by_id and all(q[field] == questions_by_id[q['id']][field] for field in snapshot_fields)
+    for q in current_group['questions'])
+if not (current_group and current_group['description'] == group_desc and group_snapshot_ok):
+    prev_group = current_group or max((q for q in quizzes if q['title'] == group_title), key=lambda q: q['version'], default=None)
+    call('/admin/quizzes' + ('/' + prev_group['id'] if prev_group else ''), {'title': group_title,
+        'description': group_desc,
         'status': 'PUBLISHED', 'questionIds': group_ids, 'timeLimitSeconds': 2000,
-        'questionSeconds': 30, 'shuffle': True})
+        'questionSeconds': 30, 'shuffle': True}, 'PUT' if prev_group else 'POST')
 
 ch5_quiz_title = 'Chương 5 · Chức năng lãnh đạo · 25 câu'
 ch5_by_text = {q['text']: q['id'] for q in all_questions if q['chapterId'] == chapter_ids[5] and q['status'] == 'PUBLISHED'}
 ch5_source_qs = sorted((q for q in source['questions'] if q['source'] == 'bo-cau-hoi-ch5'), key=lambda q: q['sourceQuestion'])
 ch5_ids = [ch5_by_text[q['text']] for q in ch5_source_qs if q['text'] in ch5_by_text]
 assert len(ch5_ids) == 25, 'Bộ Chương 5 · 25 câu cần đủ 25 câu trước khi xuất bản'
-ch5_desc = '25 câu ôn tập Chương 5 (10 dễ · 5 trung bình · 5 khó · 5 vận dụng) · Nguồn: Giáo trình Khoa học quản lý đại cương (2019), tr.172–198.'
+ch5_desc = '25 câu ôn tập Chương 5 (4 dễ · 11 trung bình · 10 khó · nâng vận dụng) · Nguồn: Giáo trình Khoa học quản lý đại cương (2019), tr.172–198.'
 current_ch5 = next((q for q in quizzes if q['title'] == ch5_quiz_title and q['status'] == 'PUBLISHED'), None)
 snapshot_fields = ('text', 'options', 'correct', 'explanation', 'difficulty', 'imageUrl')
 ch5_snapshot_ok = current_ch5 and [q['id'] for q in current_ch5['questions']] == ch5_ids and all(
@@ -133,7 +146,7 @@ for q in existing_questions:
     if q['chapterId'] in demo:
         call('/admin/questions/' + q['id'], q | {'status': 'ARCHIVED'}, 'PUT')
 catalog = call('/catalog')
-result = {'chapters': len(chapter_ids), 'importedNow': len(pending), 'archivedNow': archived_now,
+result = {'chapters': len(chapter_ids), 'importedNow': len(pending), 'updatedNow': updated_now, 'archivedNow': archived_now,
           'publishedQuizzes': len(catalog['quizzes']),
           'courseQuestions': sum(c['count'] for c in catalog['chapters'] if c['id'] in chapter_ids.values()),
           'chapterCounts': {n: next(c['count'] for c in catalog['chapters'] if c['id'] == chapter_ids[n]) for n in chapter_ids},
