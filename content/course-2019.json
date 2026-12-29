@@ -1319,7 +1319,7 @@
         "Được kiểm định độ chính xác và có giá trị giải thích, dự báo thực tại"
       ],
       "correct": 3,
-      "explanation": "Theo Koontz, các giả thuyết khái quát phải trải qua kiểm định về độ chính xác và chứng minh được khả năng phản ánh, giải thích, dự báo thực tại trong những hoàn cảnh tương tự trước khi được coi là nguyên tắc. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 45.",
+      "explanation": "Vì sao đúng: Theo quy trình phương pháp khoa học của Harold Koontz, khái quát lý thuyết chỉ trở thành nguyên tắc quản lý khi được kiểm định độ chính xác và chứng minh giá trị giải thích, dự báo thực tại trong các hoàn cảnh tương tự.\nLoại trừ nhiễu: Việc trích dẫn lặp lại trong báo cáo hay lãnh đạo phê duyệt hành chính không thay thế kiểm chứng khoa học; còn chuẩn hóa thuật ngữ trước khi thu thập sự kiện lại đảo ngược trình tự quy nạp thực chứng.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 45.",
       "difficulty": "HARD",
       "source": "textbook-2019-expanded",
       "sourcePages": "45",
@@ -2162,7 +2162,7 @@
         "Tập trung quyền thẩm định chuyên môn về một đầu mối hành chính"
       ],
       "correct": 2,
-      "explanation": "Quy trình đã được kiểm chứng giúp chủ thể quản lý chủ động trong hành động, giảm thiểu chi phí, hạn chế rủi ro và tăng độ chắc chắn khi thực hiện mục tiêu. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 68.",
+      "explanation": "Vì sao đúng: Quy trình gồm các bước đã kiểm chứng thực tiễn giúp chủ thể quản lý chủ động hành động, giảm thiểu chi phí do sai sót, hạn chế rủi ro và nâng cao độ chắc chắn khi thực hiện mục tiêu.\nLoại trừ nhiễu: Tuân thủ quy trình nhằm chuẩn hóa thao tác chứ không mở rộng sáng tạo tự do tùy tiện, không thay thế việc đánh giá kết quả đầu ra bằng giám sát biểu mẫu, cũng không nhằm tập trung quyền thẩm định về một đầu mối.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 68.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "68",
@@ -2178,7 +2178,7 @@
         "Hướng dẫn thực hiện đầy đủ các bước trong quy trình chuẩn"
       ],
       "correct": 3,
-      "explanation": "Tình huống vận dụng tự biên soạn. Giáo trình nhấn mạnh việc tuân thủ từng bước quy trình đặc biệt hữu ích với người ít kinh nghiệm nhằm hạn chế bỏ sót và tùy tiện. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 68.",
+      "explanation": "Vì sao đúng: Giáo trình nhấn mạnh nguyên tắc tuân thủ từng bước quy trình chuẩn đặc biệt hữu ích với người ít kinh nghiệm, giúp ngăn chặn việc bỏ sót khâu trọng yếu và hạn chế xử lý tùy tiện theo cảm tính.\nLoại trừ nhiễu: Giao thêm hồ sơ dễ làm gia tăng rủi ro sai sót, lược bớt bước phụ vi phạm tính chặt chẽ của quy trình, còn chuyển hết hồ sơ phức tạp cho trưởng phòng gây quá tải lãnh đạo mà không khắc phục lỗi quy trình.\nNguồn: Tình huống vận dụng tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 68.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "68",
@@ -3712,7 +3712,7 @@
       ],
       "correct": 2,
       "chapter": 3,
-      "explanation": "Theo Harold Koontz, nhận thức cơ hội là điểm khởi đầu thực sự của lập kế hoạch trước khi thiết lập mục tiêu và tiền đề.\nNguồn: Nhom 7 - Quizz.csv, câu 35.",
+      "explanation": "Vì sao đúng: Theo Harold Koontz, nhận thức cơ hội là điểm khởi đầu thực sự của quy trình lập kế hoạch 8 bước, giúp tổ chức nhìn nhận trước triển vọng thị trường, nhu cầu và thế mạnh trước khi lập kế hoạch chính thức.\nLoại trừ nhiễu: Xác định mục tiêu và kế thừa các tiền đề là những bước triển khai tiếp theo sau khi đã nhận diện cơ hội, còn dự báo môi trường là hoạt động bổ trợ cho việc xây dựng tiền đề chứ không phải bước mở đầu.\nNguồn: Nhom 7 - Quizz.csv, câu 35.",
       "source": "csv-nhom7",
       "sourceQuestion": 35,
       "difficulty": "MEDIUM"
@@ -3727,7 +3727,7 @@
       ],
       "correct": 3,
       "chapter": 3,
-      "explanation": "Bước cuối cùng trong quy trình 8 bước của Harold Koontz là lượng hóa kế hoạch dưới dạng ngân quỹ để bảo đảm cân đối nguồn lực thực thi.\nNguồn: Nhom 7 - Quizz.csv, câu 36.",
+      "explanation": "Vì sao đúng: Bước thứ tám (cuối cùng) trong quy trình 8 bước của Harold Koontz là lượng hóa kế hoạch bằng ngân quỹ, giúp quy đổi các mục tiêu và hoạt động thành chỉ tiêu tài chính để bảo đảm cân đối nguồn lực thực thi.\nLoại trừ nhiễu: Xây dựng các kế hoạch bổ trợ nằm ở bước thứ bảy ngay trước đó; xác định tiêu chuẩn kiểm tra thuộc chức năng kiểm soát; còn triển khai kế hoạch tác nghiệp là giai đoạn tổ chức thực hiện sau khâu lập kế hoạch.\nNguồn: Nhom 7 - Quizz.csv, câu 36.",
       "source": "csv-nhom7",
       "sourceQuestion": 36,
       "difficulty": "HARD"
@@ -3742,7 +3742,7 @@
       ],
       "correct": 0,
       "chapter": 3,
-      "explanation": "James H. Donnelly và cộng sự hệ thống hóa quy trình lập kế hoạch gồm 5 bước cơ bản trong tác phẩm Quản trị học căn bản.\nNguồn: Nhom 7 - Quizz.csv, câu 37.",
+      "explanation": "Vì sao đúng: Trong cuốn \"Quản trị học căn bản\", James H. Donnelly và cộng sự hệ thống hóa quy trình lập kế hoạch thành 5 bước cơ bản, từ xác định mục tiêu, phương án hành động cho đến cân đối nguồn lực và triển khai.\nLoại trừ nhiễu: Các mốc 6 bước, 7 bước hay 8 bước đều không khớp với phân chia của Donnelly; trong đó mô hình 7 bước thường gắn với quy trình chuẩn của giáo trình, còn mô hình 8 bước là phân loại kinh điển của Harold Koontz.\nNguồn: Nhom 7 - Quizz.csv, câu 37.",
       "source": "csv-nhom7",
       "sourceQuestion": 37,
       "difficulty": "EASY"
@@ -3757,7 +3757,7 @@
       ],
       "correct": 1,
       "chapter": 3,
-      "explanation": "Ba bước mở đầu quy trình 7 bước của giáo trình diễn ra theo logic: phân tích bối cảnh môi trường, xác định mục tiêu, rồi xây dựng các phương án.\nNguồn: Nhom 7 - Quizz.csv, câu 38.",
+      "explanation": "Vì sao đúng: Quy trình lập kế hoạch 7 bước của giáo trình mở đầu theo mạch logic nhân quả: phân tích bối cảnh để nắm thực trạng, từ đó xác định mục tiêu phù hợp, rồi mới xây dựng các phương án hành động khả thi.\nLoại trừ nhiễu: Đặt xác định mục tiêu trước phân tích bối cảnh hoặc xây dựng phương án trước mục tiêu đều đảo ngược logic lập kế hoạch; còn dự toán ngân sách và lập lịch trình chỉ thực hiện sau khi đã chọn phương án.\nNguồn: Nhom 7 - Quizz.csv, câu 38.",
       "source": "csv-nhom7",
       "sourceQuestion": 38,
       "difficulty": "HARD"
@@ -3787,7 +3787,7 @@
       ],
       "correct": 3,
       "chapter": 3,
-      "explanation": "Chữ A trong SMART là Achievable (Có thể đạt được), nhấn mạnh mục tiêu phải khả thi với năng lực thực tế của chủ thể thực hiện.\nNguồn: Nhom 7 - Quizz.csv, câu 40.",
+      "explanation": "Vì sao đúng: Trong mô hình thiết lập mục tiêu SMART, yếu tố thứ ba là Achievable (Có thể đạt được), nhấn mạnh mục tiêu phải khả thi và vừa sức với năng lực nhân sự cùng nguồn lực thực tế của tổ chức.\nLoại trừ nhiễu: Action-oriented (hướng hành động), Accurate (độ chính xác cao) và Ambitious (giàu tham vọng) đều không phải cách diễn giải chuẩn của tiêu chí này trong giáo trình, thậm chí tham vọng quá mức còn trái tinh thần vừa sức.\nNguồn: Nhom 7 - Quizz.csv, câu 40.",
       "source": "csv-nhom7",
       "sourceQuestion": 40,
       "difficulty": "MEDIUM"
@@ -3892,7 +3892,7 @@
       ],
       "correct": 2,
       "chapter": 3,
-      "explanation": "Kỹ thuật Delphi lấy ý kiến nhiều vòng từ nhóm chuyên gia ẩn danh nhằm tránh áp lực tâm lý đám đông hay ảnh hưởng từ người có uy tín lớn.\nNguồn: Nhom 7 - Quizz.csv, câu 47.",
+      "explanation": "Vì sao đúng: Kỹ thuật dự báo Delphi thu thập ý kiến của nhóm chuyên gia qua bảng hỏi nhiều vòng theo cơ chế ẩn danh, tổng hợp phản hồi qua từng vòng để đạt đồng thuận khách quan mà không chịu áp lực đám đông hay uy tín cá nhân.\nLoại trừ nhiễu: Tranh luận mặt đối mặt dễ bị chi phối bởi người nói lớn tiếng, khảo sát khách hàng đại trà không phải dự báo chuyên gia, còn giao cho một chuyên gia đơn lẻ dễ thiên lệch chủ quan thay vì trí tuệ tập thể.\nNguồn: Nhom 7 - Quizz.csv, câu 47.",
       "source": "csv-nhom7",
       "sourceQuestion": 47,
       "difficulty": "HARD"
@@ -3907,7 +3907,7 @@
       ],
       "correct": 3,
       "chapter": 3,
-      "explanation": "PEST viết tắt của bốn nhóm yếu tố môi trường vĩ mô: Political (Chính trị), Economic (Kinh tế), Social (Xã hội) và Technological (Công nghệ).\nNguồn: Nhom 7 - Quizz.csv, câu 48.",
+      "explanation": "Vì sao đúng: PEST là từ viết tắt của bốn nhóm nhân tố môi trường vĩ mô gồm Political (Chính trị), Economic (Kinh tế), Social (Xã hội) và Technological (Công nghệ), dùng để nhận diện bối cảnh bên ngoài khi lập kế hoạch.\nLoại trừ nhiễu: Các tổ hợp chứa Kinh doanh và Tiền tệ, Pháp luật và Kỹ thuật số hay Triết học và Đạo đức đều dịch sai từ gốc hoặc thu hẹp phiến diện phạm vi bốn trụ cột vĩ mô chuẩn của mô hình PEST.\nNguồn: Nhom 7 - Quizz.csv, câu 48.",
       "source": "csv-nhom7",
       "sourceQuestion": 48,
       "difficulty": "EASY"
@@ -3922,7 +3922,7 @@
       ],
       "correct": 0,
       "chapter": 3,
-      "explanation": "Trong ma trận SWOT, Điểm mạnh (S) và Điểm yếu (W) phản ánh môi trường nội bộ của tổ chức, còn Cơ hội (O) và Thách thức (T) thuộc môi trường bên ngoài.\nNguồn: Nhom 7 - Quizz.csv, câu 49.",
+      "explanation": "Vì sao đúng: Trong ma trận SWOT, Điểm mạnh (Strengths) và Điểm yếu (Weaknesses) phản ánh năng lực và hạn chế thuộc môi trường nội bộ mà tổ chức có thể trực tiếp kiểm soát, điều chỉnh.\nLoại trừ nhiễu: Cơ hội và Thách thức đều là nhân tố thuộc môi trường bên ngoài; còn hai cặp kết hợp Điểm mạnh với Cơ hội hoặc Điểm yếu với Thách thức đã trộn lẫn yếu tố nội bộ với ngoại cảnh thay vì tách riêng nội lực.\nNguồn: Nhom 7 - Quizz.csv, câu 49.",
       "source": "csv-nhom7",
       "sourceQuestion": 49,
       "difficulty": "MEDIUM"
@@ -3937,7 +3937,7 @@
       ],
       "correct": 1,
       "chapter": 3,
-      "explanation": "Trong ma trận BCG, ô Ngôi sao (Star) đại diện cho các sản phẩm hoặc đơn vị kinh doanh có thị phần tương đối cao trên thị trường tăng trưởng cao.\nNguồn: Nhom 7 - Quizz.csv, câu 50.",
+      "explanation": "Vì sao đúng: Trong ma trận BCG (Boston Consulting Group), ô \"Ngôi sao\" (Star) chỉ các đơn vị kinh doanh hoặc sản phẩm có thị phần tương đối cao trong thị trường tăng trưởng nhanh, giàu tiềm năng và cần tiếp tục đầu tư.\nLoại trừ nhiễu: Ba tổ hợp còn lại tương ứng với các ô khác của BCG: thị phần cao nhưng tăng trưởng thấp là Bò sữa, thị phần thấp nhưng tăng trưởng cao là Dấu hỏi, còn cả hai cùng thấp là Chó mực.\nNguồn: Nhom 7 - Quizz.csv, câu 50.",
       "source": "csv-nhom7",
       "sourceQuestion": 50,
       "difficulty": "HARD"
@@ -3960,19 +3960,19 @@
     },
     {
       "chapter": 3,
-      "text": "Tại một phòng kỹ thuật, kỹ sư trưởng có thâm niên cao nhất nhưng trưởng phòng mới có quyền phê duyệt. Chủ thể ra quyết định được xác định theo căn cứ nào?",
+      "text": "Một doanh nghiệp đặt mục tiêu \"nâng chất lượng dịch vụ thêm 15% trong quý III\" nhưng chưa rõ áp dụng cho khâu nào, nhóm khách nào và tiêu chuẩn gì. Theo SMART, điểm yếu cốt lõi là gì?",
       "options": [
-        "Người sở hữu thâm niên công tác lâu năm nhất trong bộ phận",
-        "Người trực tiếp chịu sự điều chỉnh của quyết định ban hành",
-        "Người tổng hợp và cung cấp đầy đủ thông tin cho ban lãnh đạo",
-        "Cá nhân hoặc tập thể được trao thẩm quyền hay được ủy quyền"
+        "Thiếu tính đo lường (M) do thiếu con số lượng hóa kết quả cần đạt",
+        "Thiếu tính cụ thể (S) do còn mơ hồ về đối tượng và phạm vi áp dụng",
+        "Thiếu tính thời hạn (T) do chưa ấn định mốc hoàn thành nhiệm vụ",
+        "Thiếu tính khả thi (A) do mục tiêu vượt quá năng lực nhân sự hiện tại"
       ],
-      "correct": 3,
-      "explanation": "Chủ thể ra quyết định được xác định dựa trên thẩm quyền quản lý hoặc sự ủy quyền hợp pháp, không dựa vào thâm niên hay mức độ nắm thông tin.\nTự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 118.",
-      "difficulty": "MEDIUM",
+      "correct": 1,
+      "difficulty": "HARD",
       "source": "textbook-2019-expanded",
-      "sourcePages": "118",
-      "topic": "Chủ thể quyết định"
+      "sourcePages": "96–98",
+      "topic": "Mô hình SMART - Chữ S",
+      "explanation": "Vì sao đúng: Mục tiêu đã có mức lượng hóa 15% và hạn quý III nhưng vẫn mơ hồ về khâu dịch vụ, nhóm khách hàng và chuẩn đánh giá, nên vi phạm trực tiếp chữ S (Specific — Cụ thể) trong SMART.\nLoại trừ nhiễu: Chữ M đã có con số 15%; chữ T đã có mốc quý III; còn chữ A xét tính vừa sức với năng lực thực hiện, không phải lỗi thiếu đối tượng và phạm vi.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 96–98."
     },
     {
       "chapter": 3,
@@ -3992,83 +3992,83 @@
     },
     {
       "chapter": 3,
-      "text": "Khi một doanh nghiệp đánh giá môi trường thực hiện quyết định mở rộng vùng nguyên liệu, phạm vi cần xem xét bao gồm nội dung nào?",
+      "text": "Phòng kinh doanh đặt mục tiêu \"tăng 15% doanh số dòng sản phẩm chủ lực tại khu vực miền Bắc\" nhưng không quy định ngày chốt kết quả. Theo mô hình SMART, mục tiêu này vi phạm yêu cầu nào?",
       "options": [
-        "Các yếu tố nội bộ mà ban điều hành kiểm soát trực tiếp hằng ngày",
-        "Các điều kiện tự nhiên và xã hội liên quan tới việc thực hiện",
-        "Bối cảnh hành chính tại thời điểm soạn thảo và ký ban hành văn bản",
-        "Mối quan hệ phân cấp giữa người ký ban hành và người nhận nhiệm vụ"
-      ],
-      "correct": 1,
-      "explanation": "Môi trường quyết định là không gian và điều kiện thực hiện quyết định, bao gồm cả các điều kiện tự nhiên và xã hội có liên quan.\nTự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 118.",
-      "difficulty": "MEDIUM",
-      "source": "textbook-2019-expanded",
-      "sourcePages": "118",
-      "topic": "Môi trường quyết định"
-    },
-    {
-      "chapter": 3,
-      "text": "Trong các yếu tố cấu thành quyết định quản lý, \"công cụ thực hiện quyết định\" được hiểu chính xác nhất là gì?",
-      "options": [
-        "Chủ thể có thẩm quyền phê duyệt nội dung của quyết định",
-        "Hệ thống mục tiêu định lượng mà quyết định cần hướng tới",
-        "Các biện pháp được sử dụng nhằm thực hiện quyết định đó",
-        "Những điều kiện môi trường bên ngoài chi phối quyết định"
+        "Chữ M (Measurable) vì mục tiêu chưa lượng hóa được mức tăng doanh số",
+        "Chữ S (Specific) vì mục tiêu chưa khoanh vùng rõ sản phẩm và địa bàn bán",
+        "Chữ T (Time-bound) vì mục tiêu thiếu mốc thời gian cụ thể để hoàn tất",
+        "Chữ R (Realistic) vì mục tiêu tách rời điều kiện thị trường hiện hành"
       ],
       "correct": 2,
-      "explanation": "Công cụ thực hiện là những biện pháp cụ thể phục vụ việc triển khai quyết định và được lựa chọn phụ thuộc vào mục tiêu của chủ thể quản lý.\nTự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 118.",
-      "difficulty": "MEDIUM",
+      "difficulty": "HARD",
       "source": "textbook-2019-expanded",
-      "sourcePages": "118",
-      "topic": "Công cụ thực hiện"
+      "sourcePages": "96–98",
+      "topic": "Mô hình SMART - Chữ M và T",
+      "explanation": "Vì sao đúng: Mục tiêu đã nêu rõ dòng sản phẩm, địa bàn miền Bắc và định mức tăng 15% nhưng thiếu thời điểm hoàn thành, nên vi phạm trực tiếp yêu cầu chữ T (Time-bound — Có thời hạn) trong mô hình SMART.\nLoại trừ nhiễu: Chữ M đã đáp ứng qua mức tăng 15%; chữ S đã rõ đối tượng sản phẩm và khu vực; chữ R bàn về tính thực tế chứ không xét hạn định thời gian.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 96–98."
     },
     {
       "chapter": 3,
-      "text": "Một trưởng bộ phận ra quyết định phân ca trực theo đúng thẩm quyền rồi giao tổ trưởng thực hiện. Trách nhiệm nào đi kèm với chủ thể này?",
+      "text": "Một doanh nghiệp có quy trình sản xuất còn lạc hậu và thiếu nhân lực số, nhưng đang đón cơ hội hưởng gói tín dụng ưu đãi chuyển đổi công nghệ. Theo ma trận SWOT, nhóm chiến lược phù hợp là gì?",
       "options": [
-        "Chịu trách nhiệm về mặt thủ tục ký ban hành văn bản phân công",
-        "Chuyển toàn bộ trách nhiệm kết quả sang cho người trực tiếp thi hành",
-        "Phát sinh trách nhiệm khi bản thân trực tiếp tham gia thực hiện",
-        "Chịu trách nhiệm đối với nội dung và hệ quả quyết định của mình"
-      ],
-      "correct": 3,
-      "explanation": "Thẩm quyền ra quyết định luôn gắn liền với trách nhiệm của chủ thể đối với quyết định đã ban hành, không thể đẩy hết sang người thực thi.\nTự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 119.",
-      "difficulty": "MEDIUM",
-      "source": "textbook-2019-expanded",
-      "sourcePages": "119",
-      "topic": "Trách nhiệm quyết định"
-    },
-    {
-      "chapter": 3,
-      "text": "Theo giáo trình, vì sao các quyết định của nhà quản lý cấp cao thường có phạm vi ảnh hưởng rộng hơn quyết định ở cấp cơ sở?",
-      "options": [
-        "Cấp quản lý quy định phạm vi trách nhiệm và thẩm quyền tác động",
-        "Nhà quản lý cấp cao thường nắm giữ nhiều dữ liệu chi tiết hơn cấp dưới",
-        "Quyết định ở cấp cao ít bị chi phối bởi giới hạn nguồn lực của tổ chức",
-        "Nhà quản lý cấp cao thường xử lý những tình huống đã dự báo chắc chắn"
+        "Chiến lược WO nhằm khắc phục điểm yếu nội bộ để tranh thủ cơ hội bên ngoài",
+        "Chiến lược SO nhằm phát huy thế mạnh sẵn có để đón cơ hội thị trường",
+        "Chiến lược ST nhằm dùng thế mạnh sẵn có để hạn chế thách thức ngành",
+        "Chiến lược WT nhằm thu gọn hoạt động để né tránh đe dọa bên ngoài"
       ],
       "correct": 0,
-      "explanation": "Vị trí cấp quản lý xác định phạm vi trách nhiệm và thẩm quyền, từ đó quy định tầm ảnh hưởng chiến lược hay tác nghiệp của quyết định.\nTự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 119–120.",
-      "difficulty": "MEDIUM",
+      "difficulty": "HARD",
       "source": "textbook-2019-expanded",
-      "sourcePages": "119–120",
-      "topic": "Phạm vi quyết định"
+      "sourcePages": "103–105",
+      "topic": "Ma trận SWOT - Phối hợp chiến lược",
+      "explanation": "Vì sao đúng: Quy trình lạc hậu và thiếu nhân lực số là điểm yếu nội bộ (W), còn gói tín dụng ưu đãi chuyển đổi công nghệ là cơ hội bên ngoài (O); kết hợp hai yếu tố này tạo nên chiến lược WO nhằm khắc phục điểm yếu để tận dụng cơ hội.\nLoại trừ nhiễu: SO và ST đòi hỏi dựa vào điểm mạnh sẵn có (S), còn WT là phương án phòng thủ trước mối đe dọa (T) chứ không khai thác cơ hội.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 103–105."
     },
     {
       "chapter": 3,
-      "text": "Một giám đốc phân tích tốt nhưng vẫn chọn sai phương án do báo cáo doanh số chậm và thiếu dữ liệu tồn kho. Hai yếu tố nào quyết định chất lượng quyết định?",
+      "text": "Một tập đoàn có sản phẩm truyền thống nắm thị phần dẫn đầu trong phân khúc tăng trưởng chậm, tạo dòng tiền ròng ổn định để tài trợ dự án mới. Theo ma trận BCG, sản phẩm này thuộc ô nào?",
       "options": [
-        "Thâm niên quản lý và số lượng chuyên gia tham vấn độc lập",
-        "Năng lực ra quyết định và hệ thống bảo đảm thông tin",
-        "Quy mô tổ chức và mức độ tập trung quyền lực điều hành",
-        "Tốc độ phê duyệt văn bản và sự đồng thuận của cấp dưới"
+        "Ngôi sao (Star) do dẫn đầu thị phần trong phân khúc đang mở rộng nhanh",
+        "Dấu hỏi (Question Mark) do thị phần còn nhỏ trong thị trường tăng nhanh",
+        "Chó mực (Dog) do thị phần thấp và tốc độ tăng trưởng ngành đang suy giảm",
+        "Bò sữa (Cash Cow) do giữ thị phần lớn tại thị trường tăng trưởng chậm"
+      ],
+      "correct": 3,
+      "difficulty": "HARD",
+      "source": "textbook-2019-expanded",
+      "sourcePages": "105–107",
+      "topic": "Ma trận BCG - Phân loại danh mục",
+      "explanation": "Vì sao đúng: Trong ma trận BCG, sản phẩm có thị phần tương đối cao ở thị trường tăng trưởng thấp và tạo nguồn tiền dồi dào nuôi các đơn vị khác thuộc nhóm Bò sữa (Cash Cow).\nLoại trừ nhiễu: Ngôi sao nằm ở thị trường tăng trưởng nhanh và cần vốn đầu tư lớn; Dấu hỏi có thị phần thấp trên thị trường tăng nhanh; còn Chó mực vừa có thị phần thấp vừa tăng trưởng yếu.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 105–107."
+    },
+    {
+      "chapter": 3,
+      "text": "Ban giám đốc cần phân tích trước tác động của pháp luật, lạm phát, dân số và công nghệ rồi mới đối chiếu năng lực nội bộ để lập kế hoạch. Cách phân biệt PEST và SWOT nào đúng?",
+      "options": [
+        "PEST khảo sát năng lực quản trị nội bộ còn SWOT tổng hợp bốn yếu tố vĩ mô",
+        "PEST đo lường thị phần sản phẩm chủ lực còn SWOT đánh giá cấu trúc chi phí",
+        "PEST xét bốn yếu tố vĩ mô bên ngoài còn SWOT kết hợp nội bộ và bên ngoài",
+        "PEST phân tích cơ cấu tổ chức nội bộ còn SWOT dự báo nguồn lực tài chính"
+      ],
+      "correct": 2,
+      "difficulty": "HARD",
+      "source": "textbook-2019-expanded",
+      "sourcePages": "102–105",
+      "topic": "Phân biệt PEST và SWOT",
+      "explanation": "Vì sao đúng: PEST tập trung phân tích bốn nhóm nhân tố môi trường vĩ mô bên ngoài (Chính trị–Pháp luật, Kinh tế, Văn hóa–Xã hội, Công nghệ), còn SWOT tích hợp cả nội bộ (điểm mạnh, điểm yếu) với bên ngoài (cơ hội, thách thức).\nLoại trừ nhiễu: Các cách ghép đảo vai trò nội bộ sang PEST hay thu hẹp PEST/SWOT về thị phần, cơ cấu tổ chức hoặc tài chính đều sai phạm vi công cụ.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 102–105."
+    },
+    {
+      "chapter": 3,
+      "text": "Khi ban lãnh đạo giải quyết tình trạng sụt giảm đơn hàng kéo dài tại các chi nhánh, trình tự cốt lõi của quy trình ra quyết định quản lý theo giáo trình được thực hiện theo chuỗi nào?",
+      "options": [
+        "Xây dựng phương án hành động → Xác định vấn đề cốt lõi → Đánh giá lựa chọn → Thực hiện và kiểm tra",
+        "Xác định vấn đề và mục tiêu → Lập chuẩn và phương án → Đánh giá lựa chọn → Thực hiện và kiểm tra",
+        "Xác định vấn đề và mục tiêu → Triển khai thực hiện ngay → Lập chuẩn đánh giá → Đánh giá lựa chọn",
+        "Đánh giá và lựa chọn phương án → Xác định vấn đề mục tiêu → Lập tiêu chuẩn → Thực hiện và kiểm tra"
       ],
       "correct": 1,
-      "explanation": "Giáo trình nhấn mạnh chất lượng quyết định phụ thuộc vào hai trụ cột: năng lực ra quyết định của chủ thể và chất lượng hệ thống thông tin hỗ trợ.\nTự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 120.",
-      "difficulty": "MEDIUM",
+      "difficulty": "HARD",
       "source": "textbook-2019-expanded",
-      "sourcePages": "120",
-      "topic": "Thông tin và quyết định"
+      "sourcePages": "126–130",
+      "topic": "Quy trình ra quyết định quản lý",
+      "explanation": "Vì sao đúng: Quy trình ra quyết định quản lý theo giáo trình bắt đầu từ xác định vấn đề và mục tiêu, tiếp đến xây dựng tiêu chuẩn và các phương án, đánh giá lựa chọn phương án tối ưu, rồi tổ chức thực hiện và kiểm tra đánh giá.\nLoại trừ nhiễu: Các chuỗi đảo bước đề xuất, lựa chọn hoặc triển khai lên trước khâu xác định vấn đề và tiêu chuẩn đều phá vỡ tính logic của quyết định.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 126–130."
     },
     {
       "chapter": 3,
@@ -4272,7 +4272,7 @@
         "Tạo căn cứ giữ nguyên lựa chọn ban đầu khi thị trường biến đổi"
       ],
       "correct": 2,
-      "explanation": "Giới hạn và mục tiêu cung cấp thước đo khách quan giúp sàng lọc, so sánh phương án và đánh giá hiệu quả sau khi triển khai quyết định.\nTự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 127–128.",
+      "explanation": "Vì sao đúng: Trong quy trình ra quyết định, việc xác định giới hạn và mục tiêu tạo ra tiêu chí khách quan để sàng lọc, so sánh các phương án tối ưu, đồng thời làm thước đo đánh giá mức độ thành công sau khi triển khai.\nLoại trừ nhiễu: Bước này không thay thế khâu thu thập dữ liệu phân tích, không thể tự bảo đảm thực tế diễn ra đúng hệt dự báo, và cũng không nhằm bảo thủ giữ nguyên phương án khi điều kiện thị trường thay đổi.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 127–128.",
       "difficulty": "HARD",
       "source": "textbook-2019-expanded",
       "sourcePages": "127–128",
@@ -4464,7 +4464,7 @@
         "Xếp thứ tự ưu tiên các nguyên nhân khi chưa thu thập đủ"
       ],
       "correct": 2,
-      "explanation": "Bước khởi đầu khi dựng biểu đồ xương cá là xác định thật chính xác vấn đề (kết quả bất lợi) tại vị trí đầu cá trước khi phân tách nhóm nhân tố.\nTự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 132.",
+      "explanation": "Vì sao đúng: Khi dựng biểu đồ xương cá (Ishikawa), bước khởi đầu bắt buộc là xác định chính xác vấn đề hoặc kết quả bất lợi cần phân tích ở phần đầu cá để làm đích định hướng cho việc tìm kiếm các nhánh nguyên nhân.\nLoại trừ nhiễu: Đề xuất giải pháp ngay hay xếp ưu tiên nguyên nhân khi chưa thu thập đủ đều đốt cháy giai đoạn phân tích, còn quy trách nhiệm trước cho một bộ phận dễ tạo định kiến và làm sai lệch quá trình tìm nguyên nhân gốc.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 132.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "132",
@@ -5804,7 +5804,7 @@
         "Lựa chọn con người → xây dựng bộ máy → đề ra mục tiêu → thiết kế chức năng"
       ],
       "correct": 2,
-      "explanation": "Nguyên tắc thiết kế đòi hỏi xuất phát từ mục tiêu để xác định chức năng, từ chức năng xây dựng bộ máy rồi mới bố trí con người phù hợp vào từng vị trí. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 160.",
+      "explanation": "Vì sao đúng: Theo nguyên tắc thiết kế cơ cấu tổ chức trong giáo trình, mọi thiết kế phải xuất phát từ mục tiêu để phân định chức năng, từ chức năng mới lập bộ máy và cuối cùng bố trí con người phù hợp với từng vị trí.\nLoại trừ nhiễu: Ba trình tự còn lại đều đảo ngược nguyên tắc \"vì việc đặt người\" khi thiết lập bộ máy, đặt chức danh hoặc chọn con người trước rồi mới xác định mục tiêu và chức năng, dễ gây cồng kềnh, chồng chéo.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 160.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "160",
@@ -6044,7 +6044,7 @@
         "Điều chỉnh phương thức thực hiện và nguồn lực giao"
       ],
       "correct": 1,
-      "explanation": "Phân tích và mô tả công việc là bước đầu tiên nhằm xác định rõ tính chất, yêu cầu và phạm vi nhiệm vụ trước khi đặt mục tiêu và lựa chọn người thực hiện. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 165.",
+      "explanation": "Vì sao đúng: Trong quy trình phân công công việc 7 bước của giáo trình, phân tích và mô tả cụ thể nội dung cùng yêu cầu công việc là bước đầu tiên, làm cơ sở xác định mục tiêu, chọn đúng người và phân bổ nguồn lực.\nLoại trừ nhiễu: Kiểm tra giám sát quá trình, đo lường đánh giá kết quả và điều chỉnh phương thức hay nguồn lực đều là các bước thuộc giai đoạn sau khi công việc đã được giao và đang hoặc đã triển khai.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 165.",
       "difficulty": "EASY",
       "source": "textbook-2019-expanded",
       "sourcePages": "165",
@@ -6060,7 +6060,7 @@
         "Thiết lập hệ thống kiểm tra định kỳ các sai lệch phát sinh"
       ],
       "correct": 2,
-      "explanation": "Tình huống vận dụng tự biên soạn. Theo trình tự bảy bước phân công, ngay sau khi xác định công việc và mục tiêu là bước lựa chọn người thực hiện phù hợp. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 165.",
+      "explanation": "Vì sao đúng: Theo trình tự 7 bước phân công công việc trong giáo trình, ngay sau khi phân tích công việc và xác định mục tiêu cụ thể, nhà quản lý phải xác định và lựa chọn người thực hiện có năng lực đáp ứng yêu cầu nhiệm vụ.\nLoại trừ nhiễu: Thiết lập kiểm tra sai lệch, tổng kết đánh giá hoàn thành và điều chỉnh nguồn lực theo kết quả đo lường đều là các khâu diễn ra về sau, khi đã giao việc cụ thể cho nhân sự thực hiện.\nNguồn: Tình huống vận dụng tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 165.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "165",
@@ -6076,7 +6076,7 @@
         "Hướng dẫn cụ thể cách thức và tiêu chuẩn thực hiện công việc"
       ],
       "correct": 3,
-      "explanation": "Tình huống vận dụng tự biên soạn. Quy trình phân công đặt bước hướng dẫn thực hiện ngay sau khi chọn người và trước khi tiến hành kiểm tra, giám sát. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 165.",
+      "explanation": "Vì sao đúng: Trong quy trình phân công công việc bảy bước, bước hướng dẫn cụ thể cách thức và tiêu chuẩn thực hiện nằm ngay sau khi chọn người và trước bước kiểm tra, giám sát, giúp nhân viên mới nắm vững thao tác.\nLoại trừ nhiễu: Đo lường, chấm điểm kết quả và điều chỉnh chỉ thực hiện ở các bước cuối sau khi đã triển khai; còn tái thiết kế cơ cấu toàn doanh nghiệp thuộc chức năng thiết kế tổ chức, không phải bước kế tiếp trong giao việc.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 165.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "165",
@@ -6092,7 +6092,7 @@
         "Bàn giao toàn bộ hồ sơ đánh giá cho bộ phận lưu trữ hành chính"
       ],
       "correct": 0,
-      "explanation": "Bước điều chỉnh dựa trên kết quả đo lường, đánh giá giúp khắc phục hạn chế, cải thiện hiệu quả thực hiện và hoàn thiện các chu kỳ phân công tiếp theo. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 165.",
+      "explanation": "Vì sao đúng: Bước thứ bảy khép lại quy trình phân công công việc là điều chỉnh kịp thời các sai lệch dựa trên kết quả đo lường, đánh giá, nhằm khắc phục hạn chế và hoàn thiện những chu kỳ giao việc tiếp theo.\nLoại trừ nhiễu: Giữ nguyên quy trình cũ hay chỉ bàn giao hồ sơ lưu trữ đều bỏ qua vai trò cải tiến của vòng phản hồi; còn thay đổi cơ cấu phòng ban trước khi phân tích nguyên nhân là vội vã và sai trình tự.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 165.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "165",
@@ -6108,7 +6108,7 @@
         "Áp dụng chủ yếu cho các hoạt động ngoài phạm vi quản lý tổ chức chuyên nghiệp"
       ],
       "correct": 1,
-      "explanation": "Giáo trình nhấn mạnh bảy bước phân công mang tính hướng dẫn gợi mở; nhà quản lý có kinh nghiệm có thể linh hoạt lược bớt một số bước tùy tính chất công việc mà vẫn đạt hiệu quả. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 165.",
+      "explanation": "Vì sao đúng: Giáo trình xác định quy trình bảy bước phân công chỉ mang tính gợi mở; nhà quản lý có kinh nghiệm cần vận dụng linh hoạt, có thể lược giản một số bước tùy quy mô và tính chất công việc mà vẫn hiệu quả.\nLoại trừ nhiễu: Rập khuôn đủ cả bảy bước cho mọi việc lớn nhỏ là máy móc; tách rời kinh nghiệm thực tiễn là sai bản chất nghệ thuật quản lý; còn cho rằng chỉ dùng ngoài tổ chức chuyên nghiệp thì trái với phạm vi áp dụng.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 165.",
       "difficulty": "HARD",
       "source": "textbook-2019-expanded",
       "sourcePages": "165",
@@ -6404,7 +6404,7 @@
       "sourceQuestion": 4,
       "sourcePages": "182",
       "topic": "Tháp nhu cầu Maslow",
-      "explanation": "Giáo trình nêu rõ nhu cầu tự khẳng định là bậc nhu cầu cao nhất của người lao động, gắn với khát vọng phát huy năng lực, địa vị, uy tín và quyền lực (tr.182).\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 4 (Giáo trình Khoa học quản lý đại cương 2019, tr.182)."
+      "explanation": "Vì sao đúng: Trong tháp nhu cầu năm bậc của Maslow, nhu cầu tự khẳng định bản thân (tự hoàn thiện) nằm ở đỉnh cao nhất, phản ánh khát vọng phát huy tối đa năng lực, địa vị, uy tín và quyền lực của người lao động.\nLoại trừ nhiễu: Bảo đảm an toàn việc làm thuộc bậc thứ hai (nhu cầu an toàn), giao tiếp trong quan hệ xã hội thuộc bậc thứ ba (nhu cầu xã hội), còn được thừa nhận năng lực thuộc bậc thứ tư (nhu cầu được tôn trọng).\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 4 (Giáo trình Khoa học quản lý đại cương 2019, tr.182)."
     },
     {
       "chapter": 5,
@@ -6472,7 +6472,7 @@
       "sourceQuestion": 8,
       "sourcePages": "191",
       "topic": "Quản lý theo mục tiêu (MBO)",
-      "explanation": "Giáo trình nêu rõ MBO là quá trình quản lý được xây dựng trên ba cơ sở: xác định mục tiêu, thông tin phản hồi và sự tham gia của mọi cá nhân (tr.191).\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 8 (Giáo trình Khoa học quản lý đại cương 2019, tr.191)."
+      "explanation": "Vì sao đúng: Quản lý theo mục tiêu (MBO – Management by Objectives) đứng trên ba cơ sở nền tảng: xác định mục tiêu, thông tin phản hồi và sự tham gia của mọi người.\nLoại trừ nhiễu: Lập kế hoạch, tổ chức, kiểm tra là các chức năng quản lý chung; lương, thưởng, phúc lợi là kích thích vật chất; còn quyền lực, uy tín, kỷ luật thuộc công cụ lãnh đạo, không phải ba nền tảng MBO.\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 8 (Giáo trình Khoa học quản lý đại cương 2019, tr.191)."
     },
     {
       "chapter": 5,
@@ -6506,7 +6506,7 @@
       "sourceQuestion": 10,
       "sourcePages": "196",
       "topic": "Ô bàn cờ quản lý (Blake & Mouton)",
-      "explanation": "Mô hình ô bàn cờ quản lý (Managerial Grid) do R. Blake và J. Mouton đề xuất vào giữa thế kỷ XX (tr.196). P. Hersey và K. Blanchard gắn với mô hình lãnh đạo theo tình huống.\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 10 (Giáo trình Khoa học quản lý đại cương 2019, tr.196)."
+      "explanation": "Vì sao đúng: Mô hình ô bàn cờ quản lý (Managerial Grid) phân loại phong cách lãnh đạo theo hai trục quan tâm đến sản xuất và quan tâm đến con người do Robert Blake và Jane Mouton đề xuất vào giữa thế kỷ XX.\nLoại trừ nhiễu: Paul Hersey và Ken Blanchard xây dựng mô hình lãnh đạo theo tình huống; George Litwin và Robert Stringer nghiên cứu bầu không khí tổ chức; còn Harold Koontz và Cyril O'Donnell nổi tiếng về lý thuyết quản trị học tổng quát.\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 10 (Giáo trình Khoa học quản lý đại cương 2019, tr.196)."
     },
     {
       "chapter": 5,
@@ -6608,7 +6608,7 @@
       "sourceQuestion": 16,
       "sourcePages": "180",
       "topic": "Quá trình hình thành động cơ thúc đẩy",
-      "explanation": "Sơ đồ 5.1 (tr.180) thể hiện chuỗi hình thành động cơ bắt đầu từ nhu cầu, tạo nên mong muốn, chuyển hóa thành sự thôi thúc, dẫn tới nỗ lực hành động và hướng đến trạng thái thỏa mãn.\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 16 (Giáo trình Khoa học quản lý đại cương 2019, tr.180)."
+      "explanation": "Vì sao đúng: Theo Sơ đồ 5.1, động cơ thúc đẩy hình thành theo chuỗi nhân quả từ nhu cầu làm nảy sinh mong muốn, chuyển thành sự thôi thúc nội tâm, dẫn đến nỗ lực hành động và kết thúc bằng trạng thái thỏa mãn.\nLoại trừ nhiễu: Đặt mong muốn hoặc sự thôi thúc lên trước nhu cầu là đảo ngược nguồn gốc tâm lý; còn xếp thỏa mãn trước nỗ lực hành động thì sai logic vì chỉ khi hành động đạt kết quả mới tạo ra sự thỏa mãn.\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 16 (Giáo trình Khoa học quản lý đại cương 2019, tr.180)."
     },
     {
       "chapter": 5,
@@ -6659,7 +6659,7 @@
       "sourceQuestion": 19,
       "sourcePages": "196–197",
       "topic": "Ô bàn cờ quản lý (Blake & Mouton)",
-      "explanation": "Trên ô bàn cờ quản lý (tr.196–197), tọa độ 9.1 là quản lý chuyên quyền công việc (quan tâm cao đến sản xuất, ít quan tâm con người); 1.9 là kiểu câu lạc bộ; 1.1 là suy giảm; 9.9 là quản lý đồng đội.\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 19 (Giáo trình Khoa học quản lý đại cương 2019, tr.196–197)."
+      "explanation": "Vì sao đúng: Trên ô bàn cờ quản lý, số đầu chỉ mức quan tâm đến sản xuất (công việc) và số sau chỉ mức quan tâm đến con người, nên tọa độ 9.1 là phong cách chuyên quyền công việc: tối đa cho nhiệm vụ, tối thiểu cho con người.\nLoại trừ nhiễu: Quản lý kiểu câu lạc bộ tương ứng tọa độ 1.9, quản lý suy giảm hiệu quả ứng với tọa độ 1.1, còn quản lý kiểu đồng đội quan tâm cao cả hai mặt ứng với tọa độ 9.9 chứ không phải 9.1.\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 19 (Giáo trình Khoa học quản lý đại cương 2019, tr.196–197)."
     },
     {
       "chapter": 5,
@@ -6710,7 +6710,7 @@
       "sourceQuestion": 22,
       "sourcePages": "191",
       "topic": "Vận dụng quản lý theo mục tiêu (MBO)",
-      "explanation": "Để MBO phát huy hiệu quả, nhà quản lý phải xác định mục tiêu trên cơ sở sản phẩm đầu ra, có số liệu cụ thể và đo lường được về doanh thu, sản lượng hoặc thời hạn (tr.191).\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 22 (Vận dụng) (Giáo trình Khoa học quản lý đại cương 2019, tr.191)."
+      "explanation": "Vì sao đúng: Trong quản lý theo mục tiêu (MBO), mục tiêu phải gắn với sản phẩm đầu ra, có chỉ tiêu định lượng cụ thể và thời hạn rõ ràng để làm thước đo đánh giá thay vì khẩu hiệu chung chung như \"bán hàng tốt hơn\".\nLoại trừ nhiễu: Giữ diễn đạt định tính khiến không đo lường được kết quả; để nhân viên tự đặt mục tiêu tách rời kế hoạch phá vỡ tính thống nhất; còn chuyển sang lương cố định theo thời gian lại từ bỏ bản chất MBO.\nNguồn: Bộ câu hỏi ôn tập Chương 5 · Chức năng lãnh đạo, câu 22 (Vận dụng) (Giáo trình Khoa học quản lý đại cương 2019, tr.191)."
     },
     {
       "chapter": 5,
@@ -6795,35 +6795,35 @@
     },
     {
       "chapter": 5,
-      "text": "Theo cách phân loại các quan điểm trong giáo trình, trường phái quản lý cổ điển nhìn nhận bản chất lãnh đạo gắn chặt với phương thức nào?",
+      "text": "Một trưởng phòng ưu tiên tối đa sự hài lòng, duy trì bầu không khí thân thiện cho nhân viên nhưng ít đặt nặng định mức năng suất. Trên ô bàn cờ Blake–Mouton, phong cách này ứng với tọa độ nào?",
       "options": [
-        "Tổ chức thảo luận tập thể để đạt sự đồng thuận tự nguyện",
-        "Trao quyền cho từng cá nhân tự thiết kế mục tiêu công việc riêng",
-        "Xây dựng quan hệ gần gũi nhằm khích lệ tinh thần làm việc nội bộ",
-        "Sử dụng quyền lực và sức mạnh để chi phối hành vi cấp dưới"
+        "Tọa độ 1.9 (kiểu câu lạc bộ): quan tâm cao con người nhưng ít chú trọng sản xuất",
+        "Tọa độ 9.1 (chuyên quyền công việc): đặt nặng sản xuất nhưng ít chú ý nhân sự",
+        "Tọa độ 5.5 (trung dung): giữ mức cân bằng vừa phải giữa công việc và con người",
+        "Tọa độ 9.9 (quản lý theo nhóm): đề cao đồng thời hiệu suất lẫn quan hệ nhân sự"
       ],
-      "correct": 3,
-      "explanation": "Giáo trình nêu trường phái quản lý cổ điển xem lãnh đạo chủ yếu là quá trình dùng quyền lực hoặc sức mạnh để chi phối hành vi của người khác. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 174.",
-      "difficulty": "MEDIUM",
+      "correct": 0,
+      "difficulty": "HARD",
       "source": "textbook-2019-expanded",
-      "sourcePages": "174",
-      "topic": "Các cách tiếp cận lãnh đạo"
+      "sourcePages": "196–197",
+      "topic": "Ô bàn cờ quản lý Blake–Mouton",
+      "explanation": "Vì sao đúng: Trên ô bàn cờ quản lý Blake–Mouton, trục hoành biểu thị mức quan tâm sản xuất và trục tung biểu thị mức quan tâm con người; ưu tiên tối đa bầu không khí dễ chịu nhưng xem nhẹ năng suất là tọa độ 1.9 (kiểu câu lạc bộ).\nLoại trừ nhiễu: Tọa độ 9.1 nghiêng hẳn về công việc; 5.5 duy trì mức trung bình ở cả hai trục; 9.9 hướng tới hiệu quả tối đa ở cả sản xuất lẫn con người.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 196–197."
     },
     {
       "chapter": 5,
-      "text": "So với trường phái cổ điển, trường phái tâm lý xã hội quan tâm đặc biệt đến phương thức gây ảnh hưởng nào?",
+      "text": "Một chuyên viên giàu kinh nghiệm, nắm vững kỹ thuật nhưng gần đây thiếu tự tin và giảm động lực sau sự cố dự án. Theo mô hình Hersey–Blanchard, trưởng phòng nên vận dụng phong cách nào?",
       "options": [
-        "Các biện pháp tâm lý xã hội và phong cách lãnh đạo",
-        "Mức độ chuyên môn hóa sâu của các chức năng quản lý",
-        "Tính chặt chẽ của tuyến mệnh lệnh từ cấp cao xuống",
-        "Chuẩn hóa thẩm quyền hành chính theo từng cấp bậc"
+        "Phong cách hướng dẫn: giao việc chi tiết và giám sát chặt tiến độ thực hiện",
+        "Phong cách tư vấn (kèm cặp): vừa định hướng nghiệp vụ vừa giải thích thuyết phục",
+        "Phong cách ủy quyền: trao quyền chủ động tối đa và giữ mức giám sát rất thấp",
+        "Phong cách tham gia (hỗ trợ): khích lệ tinh thần và cùng chia sẻ quyết định"
       ],
-      "correct": 0,
-      "explanation": "Trường phái tâm lý xã hội chú trọng gây ảnh hưởng đến con người bằng các biện pháp tâm lý – xã hội và việc vận dụng phong cách lãnh đạo phù hợp. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 174.",
-      "difficulty": "MEDIUM",
+      "correct": 3,
+      "difficulty": "HARD",
       "source": "textbook-2019-expanded",
-      "sourcePages": "174",
-      "topic": "Các cách tiếp cận lãnh đạo"
+      "sourcePages": "194–195",
+      "topic": "Lãnh đạo tình huống Hersey–Blanchard",
+      "explanation": "Vì sao đúng: Theo mô hình lãnh đạo tình huống Hersey–Blanchard, nhân viên có năng lực chuyên môn cao nhưng thiếu tự tin hoặc giảm động lực cần hành vi hỗ trợ cao và định hướng thấp, tức phong cách tham gia (hỗ trợ).\nLoại trừ nhiễu: Hướng dẫn và tư vấn hợp với người chưa vững kỹ năng cần kèm sát; ủy quyền dành cho người vừa thành thạo vừa sẵn sàng chủ động cao.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 194–195."
     },
     {
       "chapter": 5,
@@ -7443,7 +7443,7 @@
         "Chờ đến cuối kỳ đánh giá mới phân định lại nhiệm vụ từng người"
       ],
       "correct": 2,
-      "explanation": "Tình huống vận dụng tự biên soạn. Trong MBO, sau khi thống nhất mục tiêu bộ phận, từng cá nhân cần xây dựng chương trình hành động cụ thể để hiện thực hóa mục tiêu đã cam kết. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 191.",
+      "explanation": "Vì sao đúng: Trong trình tự triển khai MBO, ngay sau khi tập thể thảo luận và thông qua mục tiêu bộ phận, mỗi cá nhân cần chủ động đề ra chương trình hành động cụ thể để hiện thực hóa phần việc đã cam kết.\nLoại trừ nhiễu: Thu gọn mục tiêu cá nhân làm mất trách nhiệm trực tiếp; giữ kín chương trình ở cấp trưởng bộ phận triệt tiêu tính tham gia; còn đợi đến cuối kỳ mới phân định nhiệm vụ sẽ làm trễ toàn bộ quá trình thực thi.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 191.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "191",
@@ -8023,19 +8023,19 @@
     },
     {
       "chapter": 6,
-      "text": "Một doanh nghiệp triển khai kiểm tra định kỳ các tổ sản xuất nhưng chỉ chú ý ghi nhận lỗi vi phạm. Theo bản chất kiểm tra, doanh nghiệp này cần làm rõ đồng thời hai mặt kết quả nào?",
+      "text": "Khi thiết lập hệ thống kiểm tra định kỳ đối với chất lượng sản xuất tại nhà máy, ban điều hành phải tuân thủ trình tự ba bước cơ bản nào của quy trình kiểm tra trong quản lý?",
       "options": [
-        "Mức doanh thu thuần và tổng chi phí vận hành",
-        "Phạm vi quyền hạn và ranh giới trách nhiệm",
-        "Những ưu điểm đạt được và các hạn chế tồn tại",
-        "Năng lực chuyên môn và mức độ đãi ngộ nhân sự"
+        "Đo lường kết quả thực hiện → Thiết lập hệ thống tiêu chuẩn kiểm tra → Điều chỉnh sai lệch",
+        "Xây dựng tiêu chuẩn kiểm tra → Điều chỉnh ngay các sai lệch phát sinh → Đo lường kết quả đạt",
+        "Xây dựng tiêu chuẩn kiểm tra → Đo lường đánh giá thực hiện → Tiến hành điều chỉnh sai lệch",
+        "Tiến hành điều chỉnh sai lệch → Thiết lập chuẩn mực đánh giá → Đo lường kết quả thực hiện"
       ],
       "correct": 2,
-      "explanation": "Kiểm tra không nhằm soi lỗi đơn thuần mà phải làm rõ cả ưu điểm để phát huy lẫn hạn chế để khắc phục, giúp tổ chức phát triển đúng mục tiêu. Tình huống vận dụng tự biên soạn. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 205.",
-      "difficulty": "MEDIUM",
+      "difficulty": "HARD",
       "source": "textbook-2019-expanded",
-      "sourcePages": "205",
-      "topic": "Bản chất kiểm tra"
+      "sourcePages": "222–225",
+      "topic": "Trình tự quy trình kiểm tra",
+      "explanation": "Vì sao đúng: Quy trình kiểm tra trong quản lý gồm ba bước nối tiếp chặt chẽ: xây dựng tiêu chuẩn kiểm tra làm thước đo, đo lường và đánh giá thực hiện so với tiêu chuẩn, sau cùng tiến hành điều chỉnh sai lệch.\nLoại trừ nhiễu: Không có tiêu chuẩn trước thì không thể đo lường khách quan, và chưa đo lường đối chiếu thì không đủ căn cứ để điều chỉnh sai lệch.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 222–225."
     },
     {
       "chapter": 6,
@@ -8055,19 +8055,19 @@
     },
     {
       "chapter": 6,
-      "text": "Một hội đồng chuyên môn xem xét chất lượng hồ sơ dự án để nhận định giá trị và xếp loại mức độ đạt chuẩn mà chưa can thiệp điều chỉnh. Hoạt động này gần nhất với khái niệm nào?",
+      "text": "Một ban quản lý dự án xây dựng có hàng trăm hạng mục nối tiếp phức tạp cần xác định chuỗi công việc găng và quan hệ phụ thuộc. Công cụ nào phù hợp hơn và khác biểu đồ Gantt ở điểm nào?",
       "options": [
-        "Đánh giá chất lượng",
-        "Kiểm soát sai lệch kỹ thuật",
-        "Kiểm tra toàn diện quy trình",
-        "Thanh tra tuân thủ pháp luật"
+        "Sơ đồ mạng lưới PERT vì thể hiện quan hệ phụ thuộc giữa các việc và đường găng",
+        "Biểu đồ thanh ngang Gantt vì mô tả rõ mạng lưới phụ thuộc và xác định đường găng",
+        "Biểu đồ thanh ngang Gantt vì dự toán được phân phối xác suất thời gian từng khâu",
+        "Sơ đồ mạng lưới PERT vì trình bày đơn giản thanh tiến độ song song theo mốc ngày"
       ],
       "correct": 0,
-      "explanation": "Đánh giá hướng tới xem xét giá trị, chất lượng và phân loại đối tượng, khác với kiểm tra có bước điều chỉnh hay kiểm soát gắn thẩm quyền ngăn chặn. Tình huống vận dụng tự biên soạn. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 206.",
-      "difficulty": "MEDIUM",
+      "difficulty": "HARD",
       "source": "textbook-2019-expanded",
-      "sourcePages": "206",
-      "topic": "Mục đích đánh giá"
+      "sourcePages": "227",
+      "topic": "Phân biệt PERT và Gantt",
+      "explanation": "Vì sao đúng: Sơ đồ mạng lưới PERT biểu diễn rõ trình tự phụ thuộc giữa các hạng mục, ước lượng thời gian thực hiện và xác định đường găng cho dự án phức tạp, vượt trội biểu đồ Gantt vốn thiên về thanh ngang tiến độ theo thời gian.\nLoại trừ nhiễu: Biểu đồ Gantt không hiển thị tốt mạng phụ thuộc hay xác suất thời gian; mô tả thanh ngang song song là đặc trưng của Gantt, không phải PERT.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 227."
     },
     {
       "chapter": 6,
@@ -8223,7 +8223,7 @@
         "Hiện diện xuyên suốt từ lập kế hoạch, tổ chức đến lãnh đạo"
       ],
       "correct": 3,
-      "explanation": "Tuy được xếp ở vị trí cuối trong hệ thống bốn chức năng quản lý, kiểm tra thực tế hiện diện trong toàn bộ quy trình quản lý. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 211.",
+      "explanation": "Vì sao đúng: Dù được trình bày ở vị trí cuối trong bốn chức năng quản lý, kiểm tra thực tế đan xen và hiện diện xuyên suốt từ lập kế hoạch, tổ chức đến lãnh đạo để phát hiện và uốn nắn sai lệch kịp thời.\nLoại trừ nhiễu: Cho rằng kiểm tra chỉ bắt đầu khi ba chức năng kia khép lại, chỉ làm khâu nghiệm thu cuối kỳ hay tách biệt khỏi tổ chức và lãnh đạo đều thu hẹp sai vai trò liên hoàn, phòng ngừa của kiểm tra.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 211.",
       "difficulty": "HARD",
       "source": "textbook-2019-expanded",
       "sourcePages": "211",
@@ -8863,7 +8863,7 @@
         "Thành tích cao nhất của một bộ phận tiêu biểu làm chuẩn mẫu"
       ],
       "correct": 2,
-      "explanation": "Bước đo lường yêu cầu thu thập và ghi nhận thực trạng triển khai theo đúng nội dung tiêu chuẩn để tạo cơ sở đối chiếu khách quan. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 223.",
+      "explanation": "Vì sao đúng: Ở bước đo lường việc thực hiện trong quy trình kiểm tra, nhà quản lý cần thu thập dữ liệu thực thi thực tế bám sát hệ tiêu chuẩn đã xác lập nhằm bảo đảm cơ sở đối chiếu khách quan và chính xác.\nLoại trừ nhiễu: Đề xuất phương án điều chỉnh thuộc bước cuối sau khi đã phân tích sai lệch; ấn tượng ban đầu mang tính chủ quan; còn lấy thành tích cao nhất của một bộ phận làm mẫu là nhầm sang khâu đặt chuẩn, không phải đo lường.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 223.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "223",
@@ -9087,7 +9087,7 @@
         "Tái thiết kế cơ cấu, điều chỉnh phân công và luân chuyển nhân sự"
       ],
       "correct": 1,
-      "explanation": "Giai đoạn đo lường sử dụng các phương pháp thu thập thông tin thực tế như quan sát, phân tích báo cáo thống kê, phỏng vấn sâu và bảng hỏi. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 225.",
+      "explanation": "Vì sao đúng: Để đo lường thực trạng triển khai trong quy trình kiểm tra, giáo trình nêu nhóm phương pháp thu thập dữ liệu trực tiếp và định lượng như quan sát trực tiếp, thống kê báo cáo, phỏng vấn và bảng hỏi.\nLoại trừ nhiễu: Phân tích SWOT, Delphi, tham vấn chuyên gia và hoạch định, chọn giải pháp phục vụ khâu xây dựng biện pháp điều chỉnh; còn tái thiết kế cơ cấu hay luân chuyển nhân sự là biện pháp tổ chức sau kiểm tra.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 225.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "225",
@@ -9103,7 +9103,7 @@
         "Quan sát hiện trường, phỏng vấn sâu và khảo sát bảng hỏi"
       ],
       "correct": 2,
-      "explanation": "Các phương pháp phân tích chiến lược và trí tuệ tập thể như SWOT, chuyên gia và Delphi hỗ trợ đắc lực cho giai đoạn xây dựng giải pháp điều chỉnh. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 225.",
+      "explanation": "Vì sao đúng: Ở giai đoạn xây dựng và lựa chọn giải pháp điều chỉnh sau khi phát hiện sai lệch, giáo trình gợi ý các phương pháp phân tích chiến lược và trí tuệ tập thể như phân tích SWOT, tham vấn chuyên gia và kỹ thuật Delphi.\nLoại trừ nhiễu: Ghi chép sản lượng, chấm công, kiểm kê tài sản, rà soát chứng từ cũng như quan sát hiện trường, phỏng vấn và bảng hỏi đều là kỹ thuật thu thập số liệu của bước đo lường, không phải công cụ thiết kế giải pháp.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 225.",
       "difficulty": "HARD",
       "source": "textbook-2019-expanded",
       "sourcePages": "225",
@@ -9279,7 +9279,7 @@
         "Lường trước vấn đề phân bổ thời gian và nguồn tài chính"
       ],
       "correct": 3,
-      "explanation": "Kỹ thuật đánh giá và rà soát chương trình (PERT) giúp nhà quản lý dự liệu tiến độ, lường trước rủi ro và hạn chế hao phí thời gian cũng như tài chính. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 227.",
+      "explanation": "Vì sao đúng: Kỹ thuật đánh giá và rà soát chương trình (PERT – Program Evaluation and Review Technique) sử dụng sơ đồ mạng lưới các sự kiện và công việc để dự liệu tiến độ, lường trước vấn đề phân bổ thời gian và tài chính.\nLoại trừ nhiễu: Đánh giá hiệu suất cá nhân theo hành vi, xếp hạng nhân sự hay khảo sát mức độ hài lòng bằng thang đo mô tả đều thuộc nhóm công cụ đánh giá nhân lực, không phải kỹ thuật kiểm soát tiến độ dự án PERT.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 227.",
       "difficulty": "EASY",
       "source": "textbook-2019-expanded",
       "sourcePages": "227",
@@ -10395,7 +10395,7 @@
         "Lưu giữ ý nghĩa, nhận thức nội dung, chú ý thông điệp"
       ],
       "correct": 2,
-      "explanation": "Quá trình giải mã gồm ba bước kế tiếp nhau: chú ý tới thông điệp, nhận thức ý nghĩa của thông điệp và lưu giữ ý nghĩa đó. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 249.",
+      "explanation": "Vì sao đúng: Quá trình giải mã thông điệp của người nhận diễn ra theo ba bước nối tiếp: trước hết chú ý tới thông điệp, tiếp theo nhận thức ý nghĩa của thông điệp và cuối cùng lưu giữ ý nghĩa đó trong trí nhớ.\nLoại trừ nhiễu: Các phương án còn lại đều đảo sai trình tự nhận thức: không thể nhận thức nội dung trước khi chú ý, càng không thể lưu giữ ý nghĩa dài hạn trước khi hiểu hoặc tiếp nhận thông điệp.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 249.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "249",
@@ -10923,7 +10923,7 @@
         "Lựa chọn giải pháp, xác định vấn đề, thực hiện giải pháp, thiết kế"
       ],
       "correct": 1,
-      "explanation": "Mô hình giải quyết vấn đề diễn ra theo bốn giai đoạn kế tiếp nhau: xác định vấn đề, thiết kế giải pháp, lựa chọn giải pháp và thực hiện giải pháp. Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 258–259.",
+      "explanation": "Vì sao đúng: Mô hình giải quyết vấn đề có sự hỗ trợ của hệ thống thông tin quản lý (MIS) gồm bốn giai đoạn kế tiếp chặt chẽ: xác định vấn đề, thiết kế các phương án giải pháp, lựa chọn giải pháp tối ưu rồi tổ chức thực hiện.\nLoại trừ nhiễu: Các phương án còn lại đều xáo trộn logic ra quyết định như chọn giải pháp trước khi thiết kế phương án, hoặc thiết kế và thực hiện trước khi xác định rõ bản chất vấn đề cần giải quyết.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 258–259.",
       "difficulty": "MEDIUM",
       "source": "textbook-2019-expanded",
       "sourcePages": "258–259",
@@ -11215,35 +11215,35 @@
     },
     {
       "chapter": 8,
-      "text": "Tại một doanh nghiệp lớn, nhiệm vụ nào phản ánh đúng phạm vi trách nhiệm chủ yếu của quản lý cấp cao?",
+      "text": "Một doanh nghiệp mở rộng quy mô cần bổ sung đội ngũ trưởng phòng kinh doanh mới. Theo giáo trình, trình tự logic các bước cơ bản trong quy trình chọn lựa cán bộ quản lý là chuỗi nào?",
       "options": [
-        "Chịu trách nhiệm toàn diện tổ chức và đại diện trong quan hệ đối ngoại",
-        "Điều hành trực tiếp các tổ sản xuất và kiểm soát định mức lao động",
-        "Cụ thể hóa mục tiêu thành kế hoạch tác nghiệp cho một phòng chuyên môn",
-        "Trực tiếp hướng dẫn quy trình kỹ thuật và xử lý sự cố dây chuyền hằng ngày"
+        "Tuyển mộ tạo nguồn ứng viên → Xác định nhu cầu vị trí → Tuyển chọn đánh giá → Bố trí sử dụng",
+        "Xác định nhu cầu và chuẩn vị trí → Tuyển chọn sát hạch → Tuyển mộ tạo nguồn → Bố trí sử dụng",
+        "Xác định nhu cầu và chuẩn vị trí → Tuyển mộ ứng viên → Bố trí sử dụng ngay → Sát hạch năng lực",
+        "Xác định nhu cầu tiêu chuẩn → Tuyển mộ tạo nguồn → Tuyển chọn và thử thách → Bố trí và hội nhập"
       ],
-      "correct": 0,
-      "explanation": "Cán bộ quản lý cấp cao chịu trách nhiệm toàn diện đối với vận hành chiến lược của tổ chức và đại diện tổ chức giao dịch với các khách thể bên ngoài.\nTự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 272.",
-      "difficulty": "MEDIUM",
+      "correct": 3,
+      "difficulty": "HARD",
       "source": "textbook-2019-expanded",
-      "sourcePages": "272",
-      "topic": "Cấp quản lý"
+      "sourcePages": "280–282",
+      "topic": "Quy trình chọn lựa cán bộ quản lý",
+      "explanation": "Vì sao đúng: Quy trình chọn lựa cán bộ quản lý đi theo chuỗi logic: xác định nhu cầu và tiêu chuẩn vị trí, tuyển mộ tạo nguồn ứng viên, tuyển chọn đánh giá kết hợp thử thách, rồi bố trí sử dụng và hội nhập công việc.\nLoại trừ nhiễu: Tuyển mộ trước khi rõ tiêu chuẩn sẽ lệch đối tượng; sát hạch trước tuyển mộ hoặc bố trí trước đánh giá đều đảo ngược trình tự nhân sự.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 280–282."
     },
     {
       "chapter": 8,
-      "text": "Một trưởng phòng kinh doanh cụ thể hóa mục tiêu công ty thành kế hoạch từng nhóm bán hàng. Đây là vai trò nào của cấp trung?",
+      "text": "Để gắn kết chặt chẽ khâu đánh giá năng lực với đào tạo đội ngũ quản lý kế cận, trình tự logic từ đánh giá đến phát triển cán bộ quản lý theo giáo trình diễn ra theo chuỗi bước nào?",
       "options": [
-        "Hoạch định sứ mệnh dài hạn và tái cấu trúc mô hình kinh doanh toàn công ty",
-        "Kết nối cấp cao với cấp cơ sở thông qua triển khai quyết sách và điều hành",
-        "Thực hiện trực tiếp quy trình chăm sóc khách hàng và chốt hợp đồng lẻ",
-        "Đại diện pháp lý ký kết thỏa thuận hợp tác chiến lược với đối tác nước ngoài"
+        "Lập kế hoạch đào tạo bồi dưỡng → Thu thập thông tin đánh giá → Xác lập tiêu chuẩn → Phản hồi kết quả",
+        "Xác lập tiêu chuẩn → Thu thập thông tin đánh giá → Phản hồi tìm khoảng trống → Đào tạo bồi dưỡng",
+        "Thu thập thông tin thực hiện → Phản hồi kết quả ngay → Xác lập tiêu chuẩn → Triển khai đào tạo",
+        "Xác lập tiêu chuẩn đánh giá → Lập kế hoạch bồi dưỡng → Thu thập thông tin → Phản hồi tìm khoảng trống"
       ],
       "correct": 1,
-      "explanation": "Quản lý cấp trung giữ vai trò cầu nối giữa cấp cao và cấp cơ sở, cụ thể hóa quyết sách cấp trên thành kế hoạch và trực tiếp điều hành bộ phận phụ trách.\nTự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 272.",
-      "difficulty": "MEDIUM",
+      "difficulty": "HARD",
       "source": "textbook-2019-expanded",
-      "sourcePages": "272",
-      "topic": "Cấp quản lý"
+      "sourcePages": "287–293",
+      "topic": "Quy trình đánh giá và phát triển cán bộ",
+      "explanation": "Vì sao đúng: Gắn đánh giá với phát triển cán bộ đòi hỏi xác lập tiêu chuẩn đánh giá trước, thu thập thông tin đánh giá thực hiện, phản hồi kết quả để nhận diện khoảng trống năng lực, sau đó lập và triển khai kế hoạch đào tạo bồi dưỡng.\nLoại trừ nhiễu: Lập kế hoạch đào tạo hay thu thập thông tin trước khi có tiêu chuẩn và kết quả phản hồi sẽ thiếu căn cứ xác định đúng nhu cầu bồi dưỡng.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 287–293."
     },
     {
       "chapter": 8,
@@ -11607,7 +11607,7 @@
         "Sau khi hội đồng đã thống nhất mức đãi ngộ với ứng viên ưu tiên"
       ],
       "correct": 0,
-      "explanation": "Tuyển mộ phải tiến hành sau khi tổ chức xác định rõ nhu cầu nhân sự, mô tả công việc và bộ tiêu chuẩn cương vị để thu hút đúng đối tượng phù hợp.\nTự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 280–281.",
+      "explanation": "Vì sao đúng: Trong quy trình chọn lựa cán bộ quản lý, hoạt động tuyển mộ chỉ bắt đầu sau khi tổ chức xác định rõ nhu cầu vị trí, mô tả công việc và tiêu chuẩn năng lực để thu hút đúng đối tượng ứng viên phù hợp.\nLoại trừ nhiễu: Tuyển mộ trước bước phân tích công việc dễ gây lệch chuẩn hồ sơ; chạy theo nhân sự muốn chuyển việc là tùy hứng thiếu căn cứ; còn thỏa thuận đãi ngộ chỉ diễn ra ở khâu cuối sau khi đã tuyển chọn ứng viên.\nNguồn: Tự biên soạn theo giáo trình Khoa học quản lý đại cương (2019), tr. 280–281.",
       "difficulty": "EASY",
       "source": "textbook-2019-expanded",
       "sourcePages": "280–281",
